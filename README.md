@@ -1,4 +1,4 @@
-# Daily PM2.5 forecasting in Jakarta with emission and meteorological components
+# Probabilistic forecasting of daily PM2.5 in Jakarta using meteorological normalisation and adaptive conformal inference
 
 Code and data for the article:
 
