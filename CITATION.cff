@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Daily PM2.5 forecasting in Jakarta with emission and meteorological components"
+version: 1.0.0
+date-released: 2026-12-20
+license: MIT
+authors:
+  - family-names: Faidah
+    given-names: Defi Yusti
+    affiliation: Universitas Padjadjaran
+  - family-names: Pontoh
+    given-names: Resa Septiani
+    affiliation: Universitas Padjadjaran
+  - family-names: Winarni
+    given-names: Sri
+    affiliation: Universitas Padjadjaran
+  - family-names: Mohamed
+    given-names: Norizan
+    affiliation: Universiti Malaysia Terengganu
+  - family-names: Syahputra
+    given-names: Yaafi Ferdian
+    affiliation: Universitas Padjadjaran
+keywords: [PM2.5, air quality forecasting, meteorological normalisation, conformal prediction, Jakarta]
