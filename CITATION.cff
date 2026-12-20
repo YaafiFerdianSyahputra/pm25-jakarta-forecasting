@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code or data, please cite it as below."
-title: "Daily PM2.5 forecasting in Jakarta with emission and meteorological components"
+title: "Probabilistic forecasting of daily PM2.5 in Jakarta using meteorological normalisation and adaptive conformal inference"
 version: 1.0.0
 date-released: 2026-12-20
 license: MIT
