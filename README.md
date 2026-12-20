@@ -2,7 +2,7 @@
 
 Code and data for the article:
 
-> Faidah, D. Y., Pontoh, R. S., Winarni, S., Mohamed, N. & Syahputra, Y. F. Forecasting daily PM2.5 in Jakarta by separating emission and meteorological components with conformal prediction intervals. *Scientific Reports* (submitted).
+> Faidah, D. Y., Pontoh, R. S., Winarni, S., Mohamed, N. & Syahputra, Y. F. Probabilistic forecasting of daily PM2.5 in Jakarta using meteorological normalisation and adaptive conformal inference. *Scientific Reports* (submitted).
 
 ## Contents
 
